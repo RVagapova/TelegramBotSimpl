@@ -1,0 +1,2 @@
+spring.application.name=TelegramBot
+bot.token=YOUR_TELEGRAM_BOT_TOKEN
